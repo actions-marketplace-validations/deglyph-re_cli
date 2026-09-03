@@ -1,5 +1,5 @@
 """
-deglyph — a terminal reverse-engineering tool for native binaries.
+deglyph: a terminal reverse-engineering tool for native binaries.
 
 Loads a PE / ELF / Mach-O (or fat) object, lists its functions in a searchable
 table, follows exported-wrapper -> real-function chains, shows annotated
@@ -9,6 +9,6 @@ patterns. Backed by LIEF (container parsing) and Capstone (disassembly).
 Author: Alex Spataru
 """
 
-__version__ = "1.3.0"
+__version__ = "1.4.0"
 __author__ = "Alex Spataru"
 __all__ = ["__version__", "__author__"]
